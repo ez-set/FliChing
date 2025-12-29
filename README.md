@@ -1,4 +1,4 @@
-# FliChing
+# Fl-I Ching
 
 Arduino I Ching divination device - a modern interpretation of the ancient Chinese oracle.
 
